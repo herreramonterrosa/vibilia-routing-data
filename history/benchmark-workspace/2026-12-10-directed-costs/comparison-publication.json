@@ -1,0 +1,9 @@
+{
+  "kind": "catalog-comparison-publication",
+  "sourcePath": "comparisons/catalog.json",
+  "originalBytes": 134619029,
+  "originalSha256": "bf561bce70ea731aa78e85fc4d3cb865cd733f68cf21d07d361a5485a6195b85",
+  "archive": "catalog-comparison.bf561bce70ea731aa78e85fc4d3cb865cd733f68cf21d07d361a5485a6195b85.json.gz",
+  "archiveBytes": 5805750,
+  "archiveSha256": "c310b1cdb4a0602954f1d8f7f6a8208fec5e6e35fbedb72a78ee7e441a0f054e"
+}
